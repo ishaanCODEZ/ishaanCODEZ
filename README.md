@@ -207,8 +207,15 @@ A digital well-being and life-skills ecosystem combining AI-powered experiences 
 </tr>
 <tr>
 <td width="50%" valign="top">
+### 💉 Vacsetu PACE
 
+**Predictive Vaccination Assistance**
 
+A predictive vaccination support platform designed to identify children at risk of missing vaccine doses and help ASHA workers prioritise follow-up visits.
+
+`Predictive Analytics` `Firebase` `FCM`
+
+</td>
 <td width="50%" valign="top">
 
 ### 🧡 MindCare
@@ -223,20 +230,6 @@ A thoughtfully designed emotional wellbeing platform featuring mood tracking, pr
 
 </td>
 
-
-
-### 💉 Vacsetu PACE
-
-**Predictive Vaccination Assistance**
-
-A predictive vaccination support platform designed to identify children at risk of missing vaccine doses and help ASHA workers prioritise follow-up visits.
-
-`Predictive Analytics` `Firebase` `FCM`
-
-<a href="YOUR_VACSETU_GITHUB_REPOSITORY_LINK">↗ EXPLORE PROJECT</a>
-
-
-</td>
 </tr>
 </table>
 
