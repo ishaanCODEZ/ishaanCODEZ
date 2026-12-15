@@ -208,16 +208,21 @@ A digital well-being and life-skills ecosystem combining AI-powered experiences 
 <tr>
 <td width="50%" valign="top">
 
-### 🌿 AYUSH Virtual Herbal Garden
 
-**Interactive 3D Learning Environment**
+<td width="50%" valign="top">
 
-An immersive virtual herbal garden featuring medicinal plants, educational information, gamified quizzes and interactive exploration.
+### 🧡 MindCare
 
-`Unity` `C#` `Blender` `3D`
+**Student Emotional Wellbeing Platform**
+
+A thoughtfully designed emotional wellbeing platform featuring mood tracking, private journaling, emotional insights, reflective conversations, mindfulness practices and personalised wellness experiences.
+
+`React` `TypeScript` `FastAPI` `Python` `PostgreSQL`
+
+<a href="https://github.com/ishaanCODEZ/MindCare">↗ EXPLORE PROJECT</a> · <a href="https://mind-care-psi.vercel.app/">LIVE DEMO ↗</a>
 
 </td>
-<td width="50%" valign="top">
+
 
 ### 💉 Vacsetu PACE
 
