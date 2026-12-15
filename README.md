@@ -224,13 +224,17 @@ A thoughtfully designed emotional wellbeing platform featuring mood tracking, pr
 </td>
 
 
+
 ### 💉 Vacsetu PACE
 
 **Predictive Vaccination Assistance**
 
-A predictive vaccination support concept to identify children at risk of missing doses and prioritize visits for ASHA workers.
+A predictive vaccination support platform designed to identify children at risk of missing vaccine doses and help ASHA workers prioritise follow-up visits.
 
 `Predictive Analytics` `Firebase` `FCM`
+
+<a href="YOUR_VACSETU_GITHUB_REPOSITORY_LINK">↗ EXPLORE PROJECT</a>
+
 
 </td>
 </tr>
