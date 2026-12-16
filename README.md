@@ -254,7 +254,7 @@ Team reached the **Top 30** at the internal selection stage at MIT ADT Universit
 
 ### 🚀 MIT INDIA HACKATHON 2026
 
-Achieved **35th rank** with the Vacsetu PACE project.
+Achieved **25th rank** with the Vacsetu PACE project in finale round.
 
 </td>
 </tr>
